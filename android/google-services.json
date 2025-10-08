@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1077377578669",
+    "project_id": "location-checkin",
+    "storage_bucket": "location-checkin.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077377578669:android:8a88e2d36501869f16f824",
+        "android_client_info": {
+          "package_name": "com.example.realtime_check_in"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFa6wszl1eac_Pd1IaM0uUdyk0zA_ceho"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
