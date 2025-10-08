@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:realtime_check_in/src/features/checkin/checkin_screen.dart';
+import 'package:realtime_check_in/src/features/map/map_screen.dart';
 
 class App extends ConsumerWidget {
   const App({Key? key}) : super(key: key);
@@ -27,18 +28,18 @@ class HomeSelector extends StatelessWidget {
         child: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            // ElevatedButton(
-            //   onPressed: () => Navigator.push(
-            //     context,
-            //     MaterialPageRoute(builder: (_) => const MapPage()),
-            //   ),
-            //   child: const Text('Create Check-in Point'),
-            // ),
+            ElevatedButton(
+              onPressed: () => Navigator.push(
+                context,
+                MaterialPageRoute(builder: (_) => const MapScreen()),
+              ),
+              child: const Text('Create Check-in Point'),
+            ),
             const SizedBox(height: 12),
             ElevatedButton(
               onPressed: () => Navigator.push(
                 context,
-                MaterialPageRoute(builder: (_) => const CheckInPage()),
+                MaterialPageRoute(builder: (_) => const CheckInScreen()),
               ),
               child: const Text('Join / View Check-ins'),
             ),
