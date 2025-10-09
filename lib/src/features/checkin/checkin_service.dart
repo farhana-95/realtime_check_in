@@ -62,10 +62,10 @@ class CheckInService {
   Future<Position> _getCurrentPosition() async {
     bool serviceEnabled = await Geolocator.isLocationServiceEnabled();
     if (!serviceEnabled) {
-      throw Exception('PPPPPPP Location services are disabled.');
+      throw Exception(' Location services are disabled.');
     }
     LocationPermission permission = await Geolocator.checkPermission();
-    print("PPPPPPPP $permission");
+    print(" $permission");
     if (permission == LocationPermission.denied) {
       permission = await Geolocator.requestPermission();
       if (permission == LocationPermission.denied) {
@@ -117,7 +117,6 @@ class CheckInService {
           });
         } catch (e) {
           // ignore failures (doc could be removed)
-          debugPrint("Error updating user position: $e");
         }
       }
     });
@@ -140,11 +139,11 @@ class CheckInService {
     }
   }
 
-  /// Live count: consider as live if lastSeenAt within last 40s
+  /// Live count: consider as live if lastSeenAt within last 30s
   Stream<int> liveCountStream() {
     final coll = _firestore.collection('meta').doc('active_checkin_point').collection('active_checkins');
     return coll.snapshots().map((snap) {
-      final cutoff = DateTime.now().subtract(const Duration(seconds: 40));
+      final cutoff = DateTime.now().subtract(const Duration(seconds: 30));
       int live = 0;
       for (final doc in snap.docs) {
         final data = doc.data();

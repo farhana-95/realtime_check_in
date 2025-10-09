@@ -14,10 +14,8 @@ class AuthService {
   Future<User?> signInAnonymously() async {
     try {
       final cred = await _auth.signInAnonymously();
-      print("signInAnonymously works: ${cred.user?.uid}");
       return cred.user;
     } catch (e) {
-      print("signInAnonymously failed: $e");
       return null;
     }
   }
