@@ -10,7 +10,7 @@ plugins {
 
 android {
     namespace = "com.example.realtime_check_in"
-    compileSdk = 35
+    compileSdk = 36
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
