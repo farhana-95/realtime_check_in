@@ -1,10 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:realtime_check_in/src/features/checkin/checkin_screen.dart';
 import 'package:realtime_check_in/src/features/map/map_screen.dart';
 
 class App extends ConsumerWidget {
-  const App({Key? key}) : super(key: key);
+  const App({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -36,13 +35,6 @@ class HomeSelector extends StatelessWidget {
               child: const Text('Create Check-in Point'),
             ),
             const SizedBox(height: 12),
-            ElevatedButton(
-              onPressed: () => Navigator.push(
-                context,
-                MaterialPageRoute(builder: (_) => const CheckInScreen()),
-              ),
-              child: const Text('Join / View Check-ins'),
-            ),
           ],
         ),
       ),

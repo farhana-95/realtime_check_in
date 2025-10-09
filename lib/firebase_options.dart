@@ -17,17 +17,29 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      return web;
+      throw UnsupportedError(
+        'DefaultFirebaseOptions have not been configured for web - '
+        'you can reconfigure this by running the FlutterFire CLI again.',
+      );
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        return ios;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for ios - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.macOS:
-        return macos;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for macos - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.windows:
-        return windows;
+        throw UnsupportedError(
+          'DefaultFirebaseOptions have not been configured for windows - '
+          'you can reconfigure this by running the FlutterFire CLI again.',
+        );
       case TargetPlatform.linux:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for linux - '
@@ -40,49 +52,11 @@ class DefaultFirebaseOptions {
     }
   }
 
-  static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyBbaQMoycjHEtWvn-8YyB7Jf2hA7JkMQLA',
-    appId: '1:22063104683:web:8ea6741352bd238f4bedee',
-    messagingSenderId: '22063104683',
-    projectId: 'real-time-checkin',
-    authDomain: 'real-time-checkin.firebaseapp.com',
-    storageBucket: 'real-time-checkin.firebasestorage.app',
-    measurementId: 'G-WBB1BSB7YE',
-  );
-
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDSrWuYVWjUhFavz1Fq6Ch_naKBTsgfKHQ',
-    appId: '1:22063104683:android:e1961cacd8f2171b4bedee',
-    messagingSenderId: '22063104683',
-    projectId: 'real-time-checkin',
-    storageBucket: 'real-time-checkin.firebasestorage.app',
-  );
-
-  static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyAyc6eeva1ZiBl6S7TIoR0g05WNqScI39U',
-    appId: '1:22063104683:ios:49c9cd490ac6f42c4bedee',
-    messagingSenderId: '22063104683',
-    projectId: 'real-time-checkin',
-    storageBucket: 'real-time-checkin.firebasestorage.app',
-    iosBundleId: 'com.example.realtimeCheckIn',
-  );
-
-  static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyAyc6eeva1ZiBl6S7TIoR0g05WNqScI39U',
-    appId: '1:22063104683:ios:49c9cd490ac6f42c4bedee',
-    messagingSenderId: '22063104683',
-    projectId: 'real-time-checkin',
-    storageBucket: 'real-time-checkin.firebasestorage.app',
-    iosBundleId: 'com.example.realtimeCheckIn',
-  );
-
-  static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyBbaQMoycjHEtWvn-8YyB7Jf2hA7JkMQLA',
-    appId: '1:22063104683:web:86afe46c4cd9f31e4bedee',
-    messagingSenderId: '22063104683',
-    projectId: 'real-time-checkin',
-    authDomain: 'real-time-checkin.firebaseapp.com',
-    storageBucket: 'real-time-checkin.firebasestorage.app',
-    measurementId: 'G-NC3292246K',
+    apiKey: 'AIzaSyB7zYqDuEWUwF4TLBj7bqu9ItMV49HuV1I',
+    appId: '1:638466182765:android:34e7c6260fd4233bd23964',
+    messagingSenderId: '638466182765',
+    projectId: 'new-location-83ed1',
+    storageBucket: 'new-location-83ed1.firebasestorage.app',
   );
 }

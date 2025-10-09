@@ -1,13 +1,13 @@
 {
   "project_info": {
-    "project_number": "22063104683",
-    "project_id": "real-time-checkin",
-    "storage_bucket": "real-time-checkin.firebasestorage.app"
+    "project_number": "638466182765",
+    "project_id": "new-location-83ed1",
+    "storage_bucket": "new-location-83ed1.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:22063104683:android:e1961cacd8f2171b4bedee",
+        "mobilesdk_app_id": "1:638466182765:android:34e7c6260fd4233bd23964",
         "android_client_info": {
           "package_name": "com.example.realtime_check_in"
         }
@@ -15,7 +15,7 @@
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyDSrWuYVWjUhFavz1Fq6Ch_naKBTsgfKHQ"
+          "current_key": "AIzaSyB7zYqDuEWUwF4TLBj7bqu9ItMV49HuV1I"
         }
       ],
       "services": {

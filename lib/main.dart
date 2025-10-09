@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:realtime_check_in/src/app.dart';
-
+import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'firebase_options.dart';
 
 
@@ -11,6 +11,6 @@ void main() async {
     options: DefaultFirebaseOptions.currentPlatform,
   );
   print("🔥 Firebase initialized successfully");
-  runApp(App());
+  runApp(const ProviderScope(child: App()));
 }
 
